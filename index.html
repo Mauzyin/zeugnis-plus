@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Zeugnis+"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.json">
+<title>Zeugnis+</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header><div><div class="eyebrow">DEIN DIGITALes ZEUGNIS</div><h1>Zeugnis<span>+</span></h1></div><button id="settingsBtn" class="iconbtn" aria-label="Einstellungen">⚙</button></header>
+<main id="home">
+<section class="hero">
+<div class="eyebrow">VORAUSSICHTLICHER NOTENDURCHSCHNITT</div>
+<div class="biggrade" id="overall">–</div>
+<div class="sub" id="overallLabel">Noch keine Noten eingetragen</div>
+<div class="fi-line"><span>Fehlerindex insgesamt</span><strong id="overallFi">–</strong></div>
+</section>
+<div class="section-head"><h2>Meine Fächer</h2><button class="textbtn" id="addSubject">＋ Fach</button></div>
+<div id="subjects" class="subject-grid"></div>
+</main>
+<main id="detail" class="hidden">
+<button class="back" id="backHome">‹ Übersicht</button>
+<section class="hero detailhero"><div class="eyebrow">VORAUSSICHTLICHE FACHNOTE</div><h2 id="detailName">Fach</h2><div class="biggrade" id="detailGrade">–</div><div class="sub">Durchschnitt (Notenstufe)</div></section>
+<div id="detailContent"></div>
+</main>
+<main id="settings" class="hidden">
+<button class="back" id="backSettings">‹ Übersicht</button><h2>Einstellungen</h2>
+<section class="panel">
+<label>Schule<input value="FES Pfungstadt" id="school"></label>
+<label>Schulzweig<select id="track"><option>Gymnasium</option></select></label>
+<label>Aktuelle Jahrgangsstufe<select id="year"><option value="8">8</option><option value="9">9</option></select></label>
+<p class="hint">Der Wechsel auf Klasse 9 kann später zum Schuljahreswechsel eingestellt werden.</p>
+</section>
+<section class="panel"><h3>Notenstufen</h3><p class="hint">Die genaue Zuordnung von Durchschnitt zu 1+, 1, 1− usw. ist noch nicht mit den verbindlichen FES-Regeln abgeglichen. Bis dahin zeigt Zeugnis+ den Durchschnitt und eine vorläufige Stufe.</p></section>
+</main>
+<nav><button class="navactive" id="navHome">⌂<small>Übersicht</small></button><button id="navStats">▥<small>Statistik</small></button><button id="navCalendar">▦<small>Kalender</small></button></nav>
+</div>
+<dialog id="subjectDialog"><form method="dialog" id="subjectForm"><h3>Fach hinzufügen</h3><label>Fachname<input id="subjectName" required placeholder="z. B. Mathematik"></label><label>Fachtyp<select id="subjectType"><option value="standard">Deutschsprachiges Fach</option><option value="language">Fremdsprache</option></select></label><div class="actions"><button class="secondary" value="cancel">Abbrechen</button><button class="primary" id="saveSubject" value="default">Hinzufügen</button></div></form></dialog>
+<dialog id="gradeDialog"><form method="dialog" id="gradeForm"><h3>Eintrag hinzufügen</h3><input type="hidden" id="gradeSubjectId"><label>Art<select id="gradeKind"><option value="written">Schriftlich / Arbeit</option><option value="oral">Mündlich</option><option value="vocab">Vokabeltest</option></select></label><label>Note (1–6, z. B. 2,3)<input id="gradeValue" type="number" min="1" max="6" step=".1" required placeholder="2,3"></label><label id="fiWrap">Fehlerindex (optional)<input id="gradeFi" type="number" min="0" step=".01" placeholder="z. B. 2,42"></label><label>Datum<input id="gradeDate" type="date"></label><div class="actions"><button class="secondary" value="cancel">Abbrechen</button><button class="primary" id="saveGrade" value="default">Speichern</button></div></form></dialog>
+<script src="app.js"></script>
+</body></html>
