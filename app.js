@@ -1,5 +1,5 @@
 const $=id=>document.getElementById(id);
-let data=JSON.parse(localStorage.getItem('zeugnisPlus')||'null')||{school:'FES Pfungstadt',year:'8',subjects:[]};
+let data=JSON.parse(localStorage.getItem('zeugnisPlus')||'null')||{school:'',year:'',subjects:[]};
 let current=null;
 const defaults=['Deutsch','Mathematik','Englisch','Französisch','Latein','Biologie','Chemie','Physik','Geschichte','Erdkunde','Politik und Wirtschaft','Religion / Ethik','Kunst','Musik','Sport'];
 function save(){localStorage.setItem('zeugnisPlus',JSON.stringify(data))}
