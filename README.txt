@@ -1,4 +1,4 @@
-Zeugnis+ – Version 0.4
+Zeugnis+ – Version 0.5
 =====================
 
 Installation bei GitHub Pages
@@ -11,13 +11,13 @@ Installation bei GitHub Pages
 Enthaltene Funktionen
 - 15 voreingestellte Fächer mit Haupt-/Nebenfach und Aktiv/Pausiert.
 - Noteneingabe mit 1+, 2-, 2,3 usw.; Einträge löschen.
-- Fachabhängige Pokémon-Diagramme: Vokabeltests nur Englisch, Spanisch und Bilingual; Kunst ohne schriftliche Kategorie; Sport mit Theorie, Praxis, Arbeits- und Sozialverhalten.
+- Fachabhängige Leistungsdiagramme: Vokabeltests nur Englisch, Spanisch und Bilingual; Kunst ohne schriftliche Kategorie; Sport mit Theorie, Praxis, Arbeits- und Sozialverhalten.
 - Präsentationen, Hausaufgaben, Material dabei und Fehlerquotient erscheinen als Diagrammkategorie erst nach Aktivierung bzw. erstem Eintrag.
 - Mathe: eigene benotete Hausaufgabenkontrolle.
 - Hausaufgaben mit Fälligkeit, Materialnotiz und Erledigt-Status.
 - Arbeitstermine im Kalender; vergangene Termine werden beim Öffnen der App automatisch entfernt.
 - Notenziel, einfache Notenprognose, Notenverlauf sowie Stärken/Verbesserungsmöglichkeiten.
-- Halbjahreswechsel mit Sicherheitsabfrage, Archiv und Übernahme der 1.-Halbjahres-Fachnote als Vergleichswert im 2. Halbjahr.
+- Die App startet standardmäßig im 2. Halbjahr. Halbjahreswechsel mit Sicherheitsabfrage und Archiv; Zeugnisnoten aus dem 1. Halbjahr können je Fach manuell als Vergleichswert eingetragen werden.
 - Daten exportieren/importieren.
 
 FES-Berechnung – wichtige Einschränkung
