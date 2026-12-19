@@ -1,77 +1,9 @@
 <!doctype html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#101827">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Zeugnis+">
-<link rel="apple-touch-icon" href="icon-192.svg">
-<link rel="manifest" href="manifest.json">
-<title>Zeugnis+</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="app">
-  <header>
-    <div><div class="eyebrow">DEIN DIGITALes ZEUGNIS</div><h1>Zeugnis<span>+</span></h1></div>
-    <button id="settingsBtn" class="iconbtn" aria-label="Einstellungen">⚙</button>
-  </header>
-  <main id="homeView">
-    <section class="hero">
-      <div class="eyebrow">VORAUSSICHTLICHER NOTENDURCHSCHNITT</div>
-      <div class="biggrade" id="overall">–</div>
-      <div class="sub" id="overallLabel">Noch keine Noten eingetragen</div>
-      <div class="fi-line"><span>Fehlerquotient insgesamt</span><strong id="overallFi">–</strong></div>
-    </section>
-    <div class="section-head"><h2>Meine Fächer</h2><span class="muted small">Fächer sind fest voreingestellt</span></div>
-    <div id="subjects" class="subject-grid"></div>
-  </main>
-  <main id="detailView" class="hidden">
-    <button class="back" id="backHome">‹ Übersicht</button>
-    <section class="hero detailhero">
-      <div class="eyebrow">VORAUSSICHTLICHE FACHNOTE</div><h2 id="detailName">Fach</h2>
-      <div class="biggrade" id="detailGrade">–</div><div class="sub" id="detailLabel">Durchschnitt</div>
-    </section>
-    <div id="detailContent"></div>
-  </main>
-  <main id="statsView" class="hidden">
-    <h2>Statistik</h2>
-    <section class="panel"><div class="section-head"><h3>Noten nach Fächern</h3></div><div id="statsContent"></div></section>
-  </main>
-  <main id="calendarView" class="hidden">
-    <h2>Kalender</h2>
-    <section class="panel"><p class="hint">Alle eingetragenen Arbeiten, Tests und Projekte nach Datum sortiert.</p><div id="calendarContent"></div></section>
-  </main>
-  <main id="settingsView" class="hidden">
-    <button class="back" id="backSettings">‹ Übersicht</button><h2>Einstellungen</h2>
-    <section class="panel">
-      <label>Schule (optional)<input id="school" placeholder="Schulname"></label>
-      <label>Jahrgangsstufe<select id="year"><option value="">Bitte auswählen</option><option>8</option><option>9</option><option>10</option></select></label>
-      <p class="hint">Diese Angaben werden nur auf diesem Gerät gespeichert.</p>
-    </section>
-    <section class="panel"><h3>Fächer verwalten</h3><p class="hint">Pausierte Fächer bleiben gespeichert, zählen aber nicht zum aktuellen Gesamtdurchschnitt.</p><div id="subjectSettings"></div></section>
-    <section class="panel"><h3>Datensicherung</h3><p class="hint">Deine Daten liegen lokal in diesem Browser. Exportiere regelmäßig eine Sicherung.</p><button class="primary" id="exportBtn">Daten exportieren</button><label class="filelabel">Sicherung importieren<input type="file" id="importFile" accept="application/json"></label></section>
-  </main>
-  <nav>
-    <button class="navactive" data-view="homeView">⌂<small>Übersicht</small></button>
-    <button data-view="statsView">▥<small>Statistik</small></button>
-    <button data-view="calendarView">▦<small>Kalender</small></button>
-  </nav>
-</div>
-
-<dialog id="gradeDialog">
-<form method="dialog" id="gradeForm">
-  <h3 id="gradeDialogTitle">Eintrag hinzufügen</h3>
-  <input type="hidden" id="gradeSubjectId"><input type="hidden" id="gradeId">
-  <label>Art des Eintrags<select id="gradeKind"><option value="written">Arbeit / schriftlich</option><option value="oral">Mündlich</option><option value="vocab">Vokabeltest</option><option value="project">Projekt / Bild / praktische Arbeit</option><option value="theory">Sport – Theorie</option><option value="practice">Sport – Praxis</option><option value="work">Sport – Arbeitsverhalten</option><option value="social">Sport – Sozialverhalten</option></select></label>
-  <label>Bezeichnung<input id="gradeTitle" placeholder="z. B. Klassenarbeit 2"></label>
-  <label>Note (z. B. 1+, 2− oder 2,3)<input id="gradeValue" required placeholder="2−" autocomplete="off"></label>
-  <label id="fiWrap">Fehlerquotient (optional)<input id="gradeFi" type="number" min="0" step=".01" placeholder="z. B. 2,42"></label>
-  <label>Datum<input id="gradeDate" type="date"></label>
-  <div class="actions"><button type="button" class="secondary" id="cancelGrade">Abbrechen</button><button type="submit" class="primary">Speichern</button></div>
-</form>
-</dialog>
-<script src="app.js"></script>
-</body></html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101827"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Zeugnis+"><link rel="apple-touch-icon" href="icon-192.svg"><link rel="manifest" href="manifest.json"><title>Zeugnis+</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="app"><header><div><div class="eyebrow">DEIN DIGITALES ZEUGNIS</div><h1>Zeugnis<span>+</span></h1></div><button id="settingsBtn" class="iconbtn" aria-label="Einstellungen">⚙</button></header>
+<main id="homeView"><section class="hero"><div class="eyebrow">VORAUSSICHTLICHER NOTENDURCHSCHNITT</div><div class="biggrade" id="overall">–</div><div class="sub" id="overallLabel">Noch keine Noten eingetragen</div><div class="fi-line"><span>Fehlerquotient insgesamt</span><strong id="overallFi">–</strong></div></section><div class="section-head"><h2>Meine Fächer</h2><span class="muted small">Fächer sind fest voreingestellt</span></div><div id="subjects" class="subject-grid"></div></main>
+<main id="detailView" class="hidden"><button class="back" id="backHome">‹ Übersicht</button><section class="hero detailhero"><div class="eyebrow">VORAUSSICHTLICHE FACHNOTE</div><h2 id="detailName">Fach</h2><div class="biggrade" id="detailGrade">–</div><div class="sub" id="detailLabel">Durchschnitt</div></section><div id="detailContent"></div></main>
+<main id="statsView" class="hidden"><h2>Statistik</h2><section class="panel"><div id="statsContent"></div></section></main>
+<main id="calendarView" class="hidden"><h2>Kalender</h2><section class="panel"><p class="hint">Hier stehen deine zukünftigen Arbeitstermine. Vergangene Termine werden automatisch entfernt.</p><div id="calendarContent"></div></section></main>
+<main id="settingsView" class="hidden"><button class="back" id="backSettings">‹ Übersicht</button><h2>Einstellungen</h2><section class="panel"><label>Schule (optional)<input id="school" placeholder="Schulname"></label><label>Jahrgangsstufe<select id="year"><option value="">Bitte auswählen</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></label><p class="hint">Diese Angaben werden nur auf diesem Gerät gespeichert.</p></section><section class="panel"><h3>Halbjahr verwalten</h3><p class="hint">Aktuell: <strong id="periodLabel">1. Halbjahr</strong>. Beim Wechsel werden die Noten archiviert. Beim Start des 2. Halbjahres wird der aktuelle Fachschnitt als Vergleichsnote übernommen.</p><button class="primary" id="semesterBtn">＋ Neues Halbjahr beginnen</button></section><section class="panel"><h3>Fächer verwalten</h3><p class="hint">Pausierte Fächer bleiben gespeichert, zählen aber nicht zum aktuellen Gesamtdurchschnitt.</p><div id="subjectSettings"></div></section><section class="panel"><h3>Datensicherung</h3><p class="hint">Deine Daten liegen lokal in diesem Browser. Exportiere regelmäßig eine Sicherung.</p><button class="primary" id="exportBtn">Daten exportieren</button><label class="filelabel">Sicherung importieren<input type="file" id="importFile" accept="application/json"></label></section><section class="panel"><h3>Berechnungsgrundlage</h3><p class="hint">FES Sek I: Hauptfächer 1:1, Nebenfächer ungefähr 1/3 schriftlich und 2/3 mündlich/sonstige Leistungen. Einzelne sonstige Leistungen (z. B. Vokabeltests) werden von der Lehrkraft gewichtet. Da diese individuelle Gewichtung nicht allgemein festgelegt ist, verwendet die App innerhalb des mündlich/sonstigen Bereichs eine gleichmäßige Durchschnittsbildung als Näherung. Das ist keine offizielle Zeugnisnote.</p><p class="hint">Quelle: <a href="https://www.fes-pfungstadt.de/files/school/downloads/Allgemein/FES%20Transparenzkriterien-Stand%2026.08.26.pdf" target="_blank" rel="noopener">FES-Transparenzkriterien</a>.</p></section></main>
+<nav><button class="navactive" data-view="homeView">⌂<small>Übersicht</small></button><button data-view="statsView">▥<small>Statistik</small></button><button data-view="calendarView">▦<small>Kalender</small></button></nav></div><script src="app.js"></script></body></html>
