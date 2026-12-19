@@ -3,3 +3,4 @@
 
 /* Privacy and app lock */
 .security-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.danger{background:#7f1d1d;color:#fff;border:1px solid #ef4444;border-radius:12px;padding:12px 16px;font-weight:700;cursor:pointer}.lock-screen{position:fixed;inset:0;z-index:9999;background:rgba(5,10,20,.98);display:flex;align-items:center;justify-content:center;padding:24px}.lock-card{width:min(100%,390px);background:#121e31;border:1px solid #38506f;border-radius:22px;padding:24px;box-shadow:0 20px 70px #0009}.lock-card h2{margin-top:0}.lock-card input{width:100%;margin:12px 0}.lock-card button{width:100%;margin-top:8px}.lock-error{color:#fca5a5;min-height:1.4em}.security-note{font-size:.85rem;color:#a9bbd4}
+
