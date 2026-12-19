@@ -1,4 +1,4 @@
-Zeugnis+ – Version 0.5
+Zeugnis+ – Version 0.7
 =====================
 
 Installation bei GitHub Pages
@@ -20,10 +20,23 @@ Enthaltene Funktionen
 - Die App startet standardmäßig im 2. Halbjahr. Halbjahreswechsel mit Sicherheitsabfrage und Archiv; Zeugnisnoten aus dem 1. Halbjahr können je Fach manuell als Vergleichswert eingetragen werden.
 - Daten exportieren/importieren.
 
-FES-Berechnung – wichtige Einschränkung
-Die FES-Transparenzkriterien für Sek I nennen bei Hauptfächern 1:1 und bei Nebenfächern ungefähr 1/3 schriftlich zu 2/3 mündlich/sonstigen Leistungen. Die Gewichtung einzelner sonstiger Leistungen (z. B. Vokabeltests) wird laut FES von der Lehrkraft festgelegt; 10 % wird dort nur als Beispiel genannt. Deshalb fragt Zeugnis+ keinen Vokabeltest-Prozentsatz ab und behandelt alle eingetragenen mündlichen/sonstigen Noten gleichgewichtet als Näherung. Die angezeigte Note ist keine verbindliche Zeugnisnote.
+Berechnungs-Hinweis
+Die angezeigten Durchschnitte sind rechnerische Orientierungswerte. Die tatsächliche Zeugnisnote kann durch die individuelle Bewertung und Gewichtung der Lehrkraft abweichen.
 
 Sport: Arbeits- und Sozialverhalten werden in der rechnerischen Orientierung nur berücksichtigt, wenn die jeweilige Note zwischen Theorie- und Praxisdurchschnitt liegt. Bitte beachte, dass die tatsächliche pädagogische Bewertung der Lehrkraft abweichen kann.
 
 Datenschutz und Datensicherung
 Alle Daten werden lokal im Browser (localStorage) gespeichert und nicht automatisch synchronisiert. Vor dem Update und vor dem Halbjahreswechsel wird ein Export der Daten empfohlen. Bei einem normalen Update bleibt der lokale Speicher normalerweise erhalten; bei Browserdaten-Löschung können Daten verloren gehen.
+
+Version 0.6: Großes Leistungsdiagramm im Radar-Stil mit allen aktiven Fächern und exakten Durchschnitten. Jahresrückblick per Button mit Highlights, Fachübersicht und Druck/PDF-Funktion.
+
+Version 0.7: Der sichtbare Hinweis auf die FES-Transparenzkriterien und der entsprechende Quellenlink wurden aus den Einstellungen entfernt. Die vorhandene Berechnungslogik wurde nicht verändert.
+
+
+DATENSCHUTZ-HINWEISE (Version 0.8)
+- Noten und App-Einträge werden lokal im Browser über localStorage gespeichert.
+- Die optionale App-PIN ist nur eine einfache Bildschirmsperre. Sie verschlüsselt NICHT den lokalen Browser-Speicher und schützt nicht gegen technisch versierte Personen mit Zugriff auf das Gerät/Browserprofil.
+- Exportierte Sicherungen werden mit AES-GCM und einem aus dem Passwort abgeleiteten Schlüssel verschlüsselt. Passwort sicher aufbewahren; ohne Passwort ist die Sicherung nicht wiederherstellbar.
+- Beim Import älterer JSON-Sicherungen wird ausdrücklich darauf hingewiesen, dass diese unverschlüsselt sein können.
+- "Alle Daten löschen" entfernt die App-Daten und PIN aus dem lokalen Speicher dieses Browserprofils. Browser-Backups/Synchronisierung oder zuvor exportierte Dateien können separat weiterbestehen.
+- Dies ist keine rechtliche Prüfung oder Garantie der Datenschutzkonformität. Hosting-/Browser-Metadaten und GitHub Pages werden separat durch deren Anbieter verarbeitet.
